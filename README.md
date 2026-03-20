@@ -41,7 +41,6 @@ cp rin ~/bin/
 
 - Nim >= 2.0
 - `libpulse` (PulseAudio client library)
-- `dbus-1` headers (`/usr/include/dbus-1.0`)
 
-On Arch: `pacman -S libpulse dbus`
-On Debian/Ubuntu: `apt install libpulse-dev libdbus-1-dev`
+On Arch: `pacman -S libpulse`
+On Debian/Ubuntu: `apt install libpulse-dev`
